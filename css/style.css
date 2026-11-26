@@ -1,0 +1,79 @@
+
+@import url("https://fonts.googleapis.com/css?family=Lora|Roboto");
+
+@import url("components/container.css");
+
+@import url("components/avatar.css");
+
+@import url("components/button.css");
+
+@import url("components/banner.css");
+
+@import url("components/card.css");
+
+body {
+    font-family: 'Lora', serif;
+    font-size: 18px;
+}
+
+h1, h2, h3 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+}
+
+a {
+	text-decoration: none;
+}
+
+.shout-button, .copy-email {
+  background-color: #6C63D9;
+  color: white;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+.shout-button:hover, .copy-email:hover {
+  background-color: #5148B8;
+  transition: 0.3s;
+}
+
+.page-title,
+p:has(.email) {
+  font-family: 'Roboto', sans-serif;
+}
+
+.page-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+p:has(.email) {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.email {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 600;
+  color: #6C63D9;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+.apply-title {
+  text-align: center;
+  font-family: 'Roboto', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #2D2735;
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
